@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "titulo": "CONHECER PARA ESCOLHER: O PAPEL DA ENFERMAGEM NA PROMOÇÃO DOS DIREITOS E DA AUTONOMIA DAS GESTANTES NO PRÉ-NATAL E PLANO DE PARTO",
+    "evento": "CIC",
+    "eventoNome": "XXXV CIC - Iniciação Científica",
+    "categoria": "saude-mulher",
+    "categoriaNome": "Saúde da Mulher e Cuidado Materno Infantil",
+    "descricao": "Apresentado por: NINA CARDOSO ISLABÃO",
+    "arquivo": "public/pdfs/CONHECER PARA ESCOLHER O PAPEL DA ENFERMAGEM NA PROMOÇÃO DOS DIREITOS E DA AUTONOMIA DAS GESTANTES NO PRÉ-NATAL E PLANO DE PARTO.pdf",
+    "icone": "fa-person-breastfeeding"
+  },
+  {
+    "id": 2,
+    "titulo": "PRÁTICAS TERAPÊUTICAS GRUPAIS NO CAPSi: POSSIBILIDADES DE CUIDADO EM SAÚDE MENTAL",
+    "evento": "CIC",
+    "eventoNome": "XXXV CIC - Iniciação Científica",
+    "categoria": "saude-mental",
+    "categoriaNome": "Saúde Mental",
+    "descricao": "Apresentado por: STEFANI MACHADO LOPES",
+    "arquivo": "public/pdfs/PRÁTICAS TERAPÊUTICAS GRUPAIS NO CAPSi POSSIBILIDADES DE CUIDADO EM SAÚDE MENTAL.pdf",
+    "icone": "fa-brain"
+  },
+  {
+    "id": 3,
+    "titulo": "A CIDADE LIMPINHA E O MOSQUITO DENGOSO: RELATO DE EXPERIÊNCIA DE UMA AÇÃO DE EDUCAÇÃO EM SAÚDE COM CRIANÇAS",
+    "evento": "CEG",
+    "eventoNome": "XII CEG - Ensino de Graduação",
+    "categoria": "educacao-saude",
+    "categoriaNome": "Educação em Saúde",
+    "descricao": "Apresentado por: JULIA JORGE ANDRADE TAVARES",
+    "arquivo": "public/pdfs/A CIDADE LIMPINHA E O MOSQUITO DENGOSO RELATO DE EXPERIÊNCIA DE UMA AÇÃO DE EDUCAÇÃO EM SAÚDE COM CRIANÇAS.pdf",
+    "icone": "fa-child-reaching"
+  },
+  {
+    "id": 4,
+    "titulo": "AUTONOMIA DA PESSOA COM DOENÇA DE ALZHEIMER: (IM) POSSIBILIDADES A PARTIR DAS DIRETIVAS ANTECIPADAS DE VONTADE",
+    "evento": "CEG",
+    "eventoNome": "XII CEG - Ensino de Graduação",
+    "categoria": "saude-idoso",
+    "categoriaNome": "Saúde da Pessoa Idosa e Envelhecimento",
+    "descricao": "Apresentado por: MARIANA MONTEIRO RIVEIRA DE MOURA",
+    "arquivo": "public/pdfs/AUTONOMIA DA PESSOA COM DOENÇA DE ALZHEIMER (IM)POSSIBILIDADES A PARTIR DAS DIRETIVAS ANTECIPADAS DE VONTADE.pdf",
+    "icone": "fa-hospital-user"
+  },
+  {
+    "id": 5,
+    "titulo": "EDUCAÇÃO AMBIENTAL E EM SAÚDE NO CONTEXTO ESCOLAR: RELATO DE EXPERIÊNCIA NA E.M.E.F. DR. BALBINO MASCARENHAS",
+    "evento": "CEG",
+    "eventoNome": "XII CEG - Ensino de Graduação",
+    "categoria": "educacao-saude",
+    "categoriaNome": "Educação em Saúde",
+    "descricao": "Apresentado por: LÍVIA CHAVES MORAES",
+    "arquivo": "public/pdfs/EDUCAÇÃO AMBIENTAL E EM SAÚDE NO CONTEXTO ESCOLAR_ RELATO DE EXPERIÊNCIA NA E.M.E.F. DR. BALBINO MASCARENHAS.pdf",
+    "icone": "fa-seedling"
+  },
+  {
+    "id": 6,
+    "titulo": "EDUCAÇÃO EM SAÚDE NA ADOLESCÊNCIA: EXPERIÊNCIA DE UM PROJETO DE EXTENSÃO EM CONTEXTO ESCOLAR",
+    "evento": "CEC",
+    "eventoNome": "XIII CEC - Extensão e Cultura",
+    "categoria": "educacao-saude",
+    "categoriaNome": "Educação em Saúde",
+    "descricao": "Apresentado por: PEDRO ALOÍSIO DA SILVA",
+    "arquivo": "public/pdfs/EDUCAÇÃO EM SAÚDE NA ADOLESCÊNCIA EXPERIÊNCIA DE UM PROJETO DE EXTENSÃO EM CONTEXTO ESCOLAR.pdf",
+    "icone": "fa-user-graduate"
+  },
+  {
+    "id": 7,
+    "titulo": "PLANTAS MEDICINAIS NO CUIDADO À PESSOA IDOSA COM DOENÇA PULMONAR OBSTRUTIVA CRÔNICA NA ATENÇÃO PRIMÁRIA À SAÚDE: RELATO DE EXPERIÊNCIA",
+    "evento": "CEG",
+    "eventoNome": "XII CEG - Ensino de Graduação",
+    "categoria": "saude-idoso",
+    "categoriaNome": "Saúde da Pessoa Idosa e Envelhecimento",
+    "descricao": "Apresentado por: BRUNA DA SILVA MACHADO",
+    "arquivo": "public/pdfs/PLANTAS MEDICINAIS NO CUIDADO À PESSOA IDOSA COM DOENÇA PULMONAR OBSTRUTIVA CRÔNICA NA ATENÇÃO PRIMÁRIA À SAÚDE RELATO DE EXPERIÊNCIA.pdf",
+    "icone": "fa-leaf"
+  },
+  {
+    "id": 8,
+    "titulo": "SIMULAÇÃO INTERATIVA DA EVOLUÇÃO DO PÉ DIABÉTICO: DA LITERATURA CIENTÍFICA A UMA FERRAMENTA DIGITAL PARA O ENSINO DE GRADUAÇÃO",
+    "evento": "CEG",
+    "eventoNome": "XII CEG - Ensino de Graduação",
+    "categoria": "inovacao-tecnologia",
+    "categoriaNome": "Inovação, Tecnologia e Práticas em Saúde",
+    "descricao": "Apresentado por: PEDRO ALOÍSIO DA SILVA",
+    "arquivo": "public/pdfs/SIMULAÇÃO INTERATIVA DA EVOLUÇÃO DO PÉ DIABÉTICO DA LITERATURA CIENTÍFICA A UMA FERRAMENTA DIGITAL PARA O  ENSINO DE GRADUAÇÃO.pdf",
+    "icone": "fa-laptop-code"
+  },
+  {
+    "id": 9,
+    "titulo": "CAPACITAÇÃO SOBRE MANOBRAS DE DESENGASGO EM CRIANÇAS E GESTANTES EM UM GRUPO DE GESTANTES NA ATENÇÃO PRIMÁRIA À SAÚDE",
+    "evento": "CEC",
+    "eventoNome": "XIII CEC - Extensão e Cultura",
+    "categoria": "saude-mulher",
+    "categoriaNome": "Saúde da Mulher e Cuidado Materno Infantil",
+    "descricao": "Apresentado por: MANUELA KLUG DUARTE",
+    "arquivo": "public/pdfs/CAPACITAÇÃO SOBRE MANOBRAS DE DESENGASGO EM CRIANÇAS E GESTANTES EM UM GRUPO DE GESTANTES NA ATENÇÃO PRIMÁRIA À SAÚDE.pdf",
+    "icone": "fa-kit-medical"
+  },
+
+  {
+    "id": 10,
+    "titulo": "ATIVIDADE DE EDUCAÇÃO EM SAÚDE NA ESCOLA: UM RELATO DE EXPERIÊNCIA",
+    "evento": "CEG",
+    "eventoNome": "XII CEG - Ensino de Graduação",
+    "categoria": "educacao-saude",
+    "categoriaNome": "Educação em Saúde",
+    "descricao": "Apresentado por: KAROLINE DE MATTOS CERENTINI",
+    "arquivo": "public/pdfs/ATIVIDADE DE EDUCAÇÃO EM SAÚDE NA ESCOLA_ UM RELATO DE EXPERIÊNCIA.pdf",
+    "icone": "fa-school"
+  },
+
+  {
+    "id": 11,
+    "titulo": "LETRAMENTO DIGITAL DO PEC NO ÂMBITO DO PET-SAÚDE DIGITAL: UM RELATO DE EXPERIÊNCIA NO CAPS CASTELO",
+    "evento": "CEC",
+    "eventoNome": "XIII CEC - Extensão e Cultura",
+    "categoria": "inovacao-tecnologia",
+    "categoriaNome": "Inovação, Tecnologia e Práticas em Saúde",
+    "descricao": "Apresentado por: ANA CECÍLIA AMORIM ALVES PINHEIRO",
+    "arquivo": "public/pdfs/LETRAMENTO DIGITAL DO PEC NO ÂMBITO DO PET-SAÚDE DIGITAL UM RELATO DE EXPERIÊNCIA NO CAPS CASTELO.pdf",
+    "icone": "fa-brain"
+  },
+
+  {
+    "id": 12,
+    "titulo": "ATIVIDADES EXTENSIONISTAS INTERDISCIPLINARES REALIZADAS NO PROJETO DE EXTENSÃO BARRACA DA SAÚDE: UM RELATO DE EXPERIÊNCIA",
+    "evento": "CEC",
+    "eventoNome": "XIII CEC - Extensão e Cultura",
+    "categoria": "educacao-saude",
+    "categoriaNome": "Educação em Saúde",
+    "descricao": "Apresentado por: KAROLAINE DE MATTOS CERENTINI",
+    "arquivo": "public/pdfs/ATIVIDADES EXTENSIONISTAS INTERDISCIPLINARES REALIZADAS NO PROJETO DE EXTENSÃO BARRACA DA SAÚDE UM RELATO DE EXPERIÊNCIA.pdf",
+    "icone": "fa-tent"
+  }
+]

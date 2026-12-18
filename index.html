@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATENF 301 - Biblioteca Digital SIIEPE XII</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Menu Lateral (Sidebar) -->
+        <aside class="sidebar">
+            <div class="brand">
+    <img src="public/img/logo.jpg" alt="Logo ATENF 301" class="brand-logo">
+    <div>
+        <h2>ATENF 301</h2>
+        <p>Biblioteca SIIEPE XII</p>
+    </div>
+</div>
+
+            <nav class="nav-menu">
+                <a href="#" id="btn-inicio" class="nav-item active" onclick="filtrarGeral('todos')">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Início / Todos</span>
+                </a>
+
+                <!-- Seção de Categorias Temáticas no Menu -->
+                <div class="menu-section">
+                    <span class="menu-label">CATEGORIAS</span>
+                    <div id="sidebar-categorias"></div>
+                </div>
+
+                <!-- Seção de Eventos no Menu -->
+                <div class="menu-section">
+                    <span class="menu-label">EVENTOS (SIIEPE)</span>
+                    <div id="sidebar-eventos"></div>
+                </div>
+            </nav>
+        </aside>
+
+        <!-- Conteúdo Principal -->
+        <main class="main-content">
+                <header class="top-header">
+                    <h1 id="page-title">Apresentações SIIEPE XII</h1>
+                    <span class="badge">SIIEPE 2026</span>
+                </header>
+            <!-- Abas Rápidas no Topo -->
+            <div class="tabs-wrapper">
+                <div class="tabs-header">
+                    <button class="tab-btn active" onclick="alternarAba('categorias')">
+                        <i class="fa-solid fa-tags"></i> Por Categorias
+                    </button>
+                    <button class="tab-btn" onclick="alternarAba('eventos')">
+                        <i class="fa-solid fa-graduation-cap"></i> Por Evento
+                    </button>
+                </div>
+
+                <div id="painel-categorias" class="tab-content active">
+                    <div id="container-botoes-categorias" class="cards-grid-mini"></div>
+                </div>
+
+                <div id="painel-eventos" class="tab-content">
+                    <div id="container-botoes-eventos" class="cards-grid-mini"></div>
+                </div>
+            </div>
+
+            <!-- Lista de Documentos Renderizados -->
+            <section class="docs-section">
+                <h3 id="secao-titulo">Todos os Documentos</h3>
+                <div id="biblioteca-container" class="docs-grid"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

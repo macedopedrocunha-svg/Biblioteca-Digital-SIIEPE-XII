@@ -1,0 +1,386 @@
+:root {
+    --primary: #556B2F;          /* Verde Oliva / Musgo escolhido */
+    --primary-light: #F4F6F0;    /* Fundo suave esverdeado claro para os blocos */
+    --bg-main: #FAFBFA;          /* Fundo geral da página bem limpo */
+    --card-bg: #ffffff;
+    --text-color: #2c3e50;
+    --text-muted: #6c757d;
+    --border-radius: 12px;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-color);
+}
+
+.app-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 280px;
+    background: #ffffff;
+    border-right: 1px solid #e0e0e0;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.brand-logo {
+    width: 42px;
+    height: 42px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--primary);
+}
+
+.brand h2 { 
+    font-size: 1.1rem; 
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.5px;
+}
+
+.brand p { 
+    font-size: 0.75rem; 
+    color: var(--text-muted); 
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow-y: auto;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 14px;
+    color: var(--text-color);
+    text-decoration: none;
+    border-radius: var(--border-radius);
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s;
+    cursor: pointer;
+}
+
+.nav-item.active, .nav-item:hover {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.menu-section {
+    margin-top: 8px;
+}
+
+.menu-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    padding-left: 10px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 32px;
+}
+
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.badge {
+    background: var(--primary);
+    color: white;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+/* Tabs */
+.tabs-wrapper {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    margin-bottom: 32px;
+}
+
+.tabs-header {
+    display: flex;
+    gap: 12px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    font-size: 0.95rem;
+    padding: 8px 16px;
+    cursor: pointer;
+    color: var(--text-muted);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 8px;
+}
+
+.tab-btn.active {
+    background: var(--primary);
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.tab-content.active {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cards-grid-mini {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(155px, 1fr));
+    gap: 12px;
+}
+
+.category-card {
+    background: var(--primary-light);
+    color: var(--primary);
+    padding: 12px 10px;
+    border-radius: var(--border-radius);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    text-align: center;
+    transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+
+.category-card:hover {
+    transform: translateY(-4px);
+    background: var(--primary);
+    color: white;
+    box-shadow: 0 6px 15px rgba(85, 107, 47, 0.25);
+}
+
+.category-card i { 
+    font-size: 1.2rem;
+}
+
+.category-card span { 
+    font-size: 0.78rem;
+    font-weight: 600; 
+}
+
+/* Cards dos PDFs */
+.docs-section h3 { margin-bottom: 20px; }
+
+.docs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.pdf-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius);
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.pdf-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.pdf-card h4 {
+    font-size: 0.95rem;
+    color: var(--text-color);
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.pdf-card .autor-desc {
+    font-size: 0.85rem;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 18px;
+    background: #F9FAFB;
+    padding: 8px 12px;
+    border-left: 3px solid var(--primary);
+    border-radius: 4px;
+}
+
+.btn-ler {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #3F4E28;      /* Verde escuro musgo exato da imagem */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 50px;       /* Bordas totalmente arredondadas (estilo pílula) */
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.btn-ler i {
+    font-size: 1rem;
+    color: #ffffff;
+}
+
+.btn-ler:hover {
+    background: #2D381D;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================================================
+   ADAPTAÇÕES COMPACTAS APENAS PARA CELULAR (Telas de até 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Esconde a barra lateral no celular para ganhar espaço */
+    .sidebar {
+        display: none;
+    }
+
+    /* Reduz os espaçamentos gerais na tela do celular */
+    .main-content {
+        padding: 14px;
+    }
+
+    .top-header {
+        margin-bottom: 16px;
+    }
+
+    .top-header h1 {
+        font-size: 1.25rem;
+    }
+
+    .badge {
+        padding: 4px 10px;
+        font-size: 0.75rem;
+    }
+
+    /* Compacta o bloco de abas (Categorias e Eventos) */
+    .tabs-wrapper {
+        padding: 12px;
+        margin-bottom: 20px;
+        border-radius: 10px;
+    }
+
+    .tabs-header {
+        gap: 8px;
+        padding-bottom: 8px;
+        margin-bottom: 12px;
+    }
+
+    .tab-btn {
+        padding: 6px 12px;
+        font-size: 0.85rem;
+        flex: 1;
+        text-align: center;
+    }
+
+    /* Transforma as categorias em 2 colunas compactas no celular */
+    .cards-grid-mini {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+
+    .category-card {
+        padding: 8px 6px;
+        gap: 4px;
+        border-radius: 8px;
+    }
+
+    .category-card i {
+        font-size: 1rem;
+    }
+
+    .category-card span {
+        font-size: 0.72rem;
+        line-height: 1.2;
+    }
+
+    /* Transforma a lista de PDFs em 2 colunas bem enxutas */
+    .docs-section h3 {
+        font-size: 1.05rem;
+        margin-bottom: 12px;
+    }
+
+    .docs-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .pdf-card {
+        padding: 10px;
+        border-radius: 10px;
+    }
+
+    .pdf-card h4 {
+        font-size: 0.78rem;
+        line-height: 1.25;
+        margin-bottom: 8px;
+        display: -webkit-box;
+        -webkit-line-clamp: 3;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .pdf-card .autor-desc {
+        font-size: 0.7rem;
+        padding: 6px 8px;
+        margin-bottom: 10px;
+        border-left-width: 2px;
+    }
+
+    .btn-ler {
+        padding: 8px 14px;
+        font-size: 0.78rem;
+        border-radius: 50px;
+    }
+}
