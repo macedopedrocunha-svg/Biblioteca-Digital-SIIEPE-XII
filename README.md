@@ -3,7 +3,7 @@ Desenvolvido por Pedro Cunha Macedo e Lívia Chaves Moraes — ATENF 301.
 
 # 📚 ATENF 301 - Biblioteca Digital SIIEPE XII
 
-Biblioteca digital desenvolvida para organizar, centralizar e facilitar o acesso às apresentações e documentos da **ATENF 301** no **XII SIIEPE (Semana Integrada de Inovação, Ensino, Pesquisa e Extensão) – 2026**.
+Feito para organizar, centralizar e facilitar o acesso às apresentações e documentos da **ATENF 301** no **XII SIIEPE (Semana Integrada de Inovação, Ensino, Pesquisa e Extensão) – 2026**.
 
 🔗 **Acesse o site:** [biblioteca-digital-atenf301.netlify.app](https://biblioteca-digital-atenf301.netlify.app/)
 
@@ -20,7 +20,6 @@ Biblioteca digital desenvolvida para organizar, centralizar e facilitar o acesso
 
 ## 🛠️ Tecnologias Utilizadas
 
-*(Edite esta lista de acordo com o que você usou no código)*
 - **HTML5**
 - **CSS3**
 - **JavaScript**
