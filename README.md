@@ -27,9 +27,3 @@ Biblioteca digital desenvolvida para organizar, centralizar e facilitar o acesso
 - **Hospedagem:** [Netlify](https://www.netlify.com/)
 
 ---
-
-## 🚀 Como executar o projeto localmente
-
-1. Clone este repositório:
-   ```bash
-   git clone [https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git](https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git)
